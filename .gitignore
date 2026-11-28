@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+frontend/dist/
+.env
+.env.*
+.impeccable/config.local.json
+.impeccable/review/
+
+# build artefacts and local tools
+submissions/*.zip
+*.log
+.DS_Store
+Thumbs.db
