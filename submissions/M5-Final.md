@@ -43,6 +43,7 @@
 
 ## 5. Source code
 
+- **Repository (public):** https://github.com/Abdaluh-alotiby/sea-window. It has a detailed commit history, one commit per area: rules engine, F2, F3, API, tests, frontend, the n8n workflow, and documentation.
 - **ZIP:** `submissions/sea-window-source.zip`. It contains the `backend/` (FastAPI), `frontend/` (React and Vite), `n8n/` workflow file, `Dockerfile`, `railway.json`, `README.md` and `submissions/`.
 - **Excluded:** `node_modules/`, `.venv/`, build output and any `.env` file. The source contains **no secrets**; all credentials come from environment variables set in Railway or n8n.
 
